@@ -59,7 +59,7 @@ module "nexus" {
   version = "2.0.16"
   # source = "../terraform-aws-nexus"
 
-  name_prefix         = var.name_prefix
+  name_prefix         = var.name__prefix
   region              = var.region
   vpc_id              = module.networking.vpc_id
   public_subnets_ids  = [for subnet in module.networking.public_subnets : subnet.id]
